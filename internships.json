@@ -34,12 +34,92 @@
       "domain": "Full Stack Development"
     },
     {
+      "title": "TCS - Software Engineer Intern",
+      "location": "Chennai",
+      "mode": "Hybrid",
+      "skills": ["Java", "Python", "SQL"],
+      "openings": 5,
+      "domain": "Full Stack Development"
+    },
+    {
+      "title": "Wipro - Web Development Intern",
+      "location": "Bangalore",
+      "mode": "On-site",
+      "skills": ["HTML", "CSS", "Bootstrap"],
+      "openings": 3,
+      "domain": "Full Stack Development"
+    },
+    {
       "title": "Zoho - Software Developer Intern",
       "location": "Chennai",
       "mode": "Hybrid",
       "skills": ["Java", "HTML", "CSS"],
       "openings": 6,
       "domain": "Full Stack Development"
+    },
+    {
+      "title": "IBM - Full Stack Intern",
+      "location": "Mumbai",
+      "mode": "Remote",
+      "skills": ["React", "Node.js", "MongoDB"],
+      "openings": 4,
+      "domain": "Full Stack Development"
+    },
+    {
+      "title": "Accenture - UI Designer Intern",
+      "location": "Hyderabad",
+      "mode": "Hybrid",
+      "skills": ["Figma", "Adobe XD", "Prototyping"],
+      "openings": 3,
+      "domain": "UI/UX"
+    },
+    {
+      "title": "Adobe - UI/UX Intern",
+      "location": "Noida",
+      "mode": "Remote",
+      "skills": ["Figma", "Photoshop", "Design"],
+      "openings": 2,
+      "domain": "UI/UX"
+    },
+    {
+      "title": "Deloitte - Data Analyst Intern",
+      "location": "Mumbai",
+      "mode": "Hybrid",
+      "skills": ["Python", "SQL", "Excel"],
+      "openings": 4,
+      "domain": "Data Analytics"
+    },
+    {
+      "title": "Amazon - Data Science Intern",
+      "location": "Bangalore",
+      "mode": "Remote",
+      "skills": ["Python", "Pandas", "Machine Learning"],
+      "openings": 3,
+      "domain": "Data Analytics"
+    },
+    {
+      "title": "Cisco - Cyber Security Intern",
+      "location": "Bangalore",
+      "mode": "Hybrid",
+      "skills": ["Networking", "Linux", "Security"],
+      "openings": 3,
+      "domain": "Cyber Security"
+    },
+    {
+      "title": "IBM - Security Analyst Intern",
+      "location": "Pune",
+      "mode": "Remote",
+      "skills": ["Network Security", "Linux", "Python"],
+      "openings": 2,
+      "domain": "Cyber Security"
+    },
+    {
+      "title": "Infosys - Data Analytics Intern",
+      "location": "Chennai",
+      "mode": "On-site",
+      "skills": ["SQL", "Python", "Power BI"],
+      "openings": 4,
+      "domain": "Data Analytics"
     }
   ]
 }
