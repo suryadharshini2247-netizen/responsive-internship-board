@@ -1,0 +1,45 @@
+
+{
+  "internships": [
+    {
+      "title": "Google - Web Developer Intern",
+      "location": "Bangalore",
+      "mode": "Remote",
+      "skills": ["HTML", "CSS", "JavaScript"],
+      "openings": 5,
+      "domain": "Full Stack Development"
+    },
+    {
+      "title": "Microsoft - Software Developer Intern",
+      "location": "Hyderabad",
+      "mode": "Hybrid",
+      "skills": ["Java", "React", "SQL"],
+      "openings": 3,
+      "domain": "Full Stack Development"
+    },
+    {
+      "title": "Amazon - Full Stack Intern",
+      "location": "Chennai",
+      "mode": "On-site",
+      "skills": ["HTML", "CSS", "JavaScript"],
+      "openings": 4,
+      "domain": "Full Stack Development"
+    },
+    {
+      "title": "Infosys - Web Developer Intern",
+      "location": "Pune",
+      "mode": "Remote",
+      "skills": ["JavaScript", "React", "Node.js"],
+      "openings": 2,
+      "domain": "Full Stack Development"
+    },
+    {
+      "title": "Zoho - Software Developer Intern",
+      "location": "Chennai",
+      "mode": "Hybrid",
+      "skills": ["Java", "HTML", "CSS"],
+      "openings": 6,
+      "domain": "Full Stack Development"
+    }
+  ]
+}
